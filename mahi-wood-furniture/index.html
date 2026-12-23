@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MAHI WOOD FURNITURE</title>
+<meta name="claude:search" content="A one-page website for an interior design studio: a full-width photo hero, an intro with a photo, service cards with photos, a project gallery, a four-step process and a contact section with WhatsApp and call buttons. Bold colour bands and large display headings. A portfolio site or landing page for an interior or decor business.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--main:#4a1942;--soft:#f2f0f2;--acc:#ef8354;--onacc:#1d0b03;--ink:#17171a;--mute:#5d5d66}
+:root[data-theme=dark]{color-scheme:dark;--ink:#f1f0ee;--mute:#b5b3b0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--ink:#f1f0ee;--mute:#b5b3b0}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:light-dark(#fff,#121214);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Georgia,serif;font-weight:700;line-height:1.05;margin:0 0 .45em}
+h1{font-size:clamp(40px,6.4vw,76px)}h2{font-size:clamp(30px,4.2vw,48px)}h3{font-size:21px;line-height:1.2}
+p{margin:0 0 1em;max-width:62ch}a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding:clamp(48px,7vw,100px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+nav{position:sticky;top:0;z-index:5;background:var(--main);color:#fff;padding:12px max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+nav b{font-family:"Space Grotesk",serif;font-weight:700;font-size:22px;margin-right:auto}
+nav .l{display:flex;gap:22px}nav .l a{text-decoration:none;opacity:.85}nav .l a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--acc);color:var(--onacc);font-weight:600;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+header{position:relative;color:#fff;min-height:min(88vh,760px);display:grid;align-items:end;background:var(--main)}
+header>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.6),rgba(0,0,0,.1) 75%),linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.6))}
+header h1,header p{text-shadow:0 2px 18px rgba(0,0,0,.35)}
+header .in{position:relative;z-index:1;width:100%}
+header p{font-size:clamp(17px,1.6vw,20px);color:#f1f1f1}
+.tag{display:inline-block;background:var(--acc);color:var(--onacc);padding:6px 16px;border-radius:999px;font-weight:600;font-size:14px;margin-bottom:18px}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+.facts{display:flex;flex-wrap:wrap;gap:clamp(20px,4vw,56px);margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.3)}
+.facts b{display:block;font-family:"Space Grotesk",serif;font-weight:700;font-size:clamp(26px,3vw,36px);line-height:1}
+.facts span{font-size:14px;color:#ddd}
+.intro{background:var(--soft);color:#17171a}
+.intro .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.intro img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px 120px 4px 4px}
+.intro p{color:#3a3a40;font-size:17px}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:22px;margin-top:34px}
+.svc article{border-radius:18px;overflow:hidden;background:light-dark(#f5f4f2,#1c1c20)}
+.svc img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .6s}
+.svc article:hover img{transform:scale(1.05)}
+.svc div{padding:20px 22px 24px}.svc p{color:var(--mute);margin:0}
+.work{background:var(--main);color:#fff}
+.work>.in>p{color:rgba(255,255,255,.8)}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,18vw,240px);gap:14px;margin-top:34px}
+.gal figure{margin:0;position:relative;overflow:hidden;border-radius:14px}
+.gal figure:nth-child(1){grid-column:span 2;grid-row:span 2}.gal figure:nth-child(6){grid-column:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.6);padding:4px 12px;border-radius:999px;font-size:14px}
+@media(max-width:700px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.gal figure:nth-child(6){grid-column:span 1}}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:34px}
+.steps b{font-family:"Space Grotesk",serif;font-weight:700;font-size:52px;line-height:1;color:var(--acc);display:block;margin-bottom:8px}
+.steps p{color:var(--mute)}
+.cta{background:var(--acc);color:var(--onacc)}
+.cta .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.cta .btn{background:var(--main);color:#fff}.cta .btn.o{background:transparent;color:inherit}
+dl{margin:0;background:rgba(255,255,255,.35);border-radius:18px;padding:24px}
+dt{font-size:14px;opacity:.75}dd{margin:0 0 14px;font-size:18px;font-weight:500;overflow-wrap:anywhere}dd:last-child{margin:0}
+footer{background:var(--main);color:rgba(255,255,255,.75);font-size:14px;text-align:center;padding:22px 16px}
+.small{font-size:13px;opacity:.7;margin-top:14px}
+@media(max-width:760px){.intro .in,.cta .in{grid-template-columns:minmax(0,1fr)}nav .l{display:none}.intro img{aspect-ratio:4/3}}
+@page{size:1280px 1800px;margin:0}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}nav{position:static}header{min-height:720px}.band,section,header{break-inside:avoid}.svc article,.gal figure{break-inside:avoid}.small{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="in"><b>MAHI WOOD FURNITURE</b><span class="l"><a href="#services">Services</a><a href="#work">Projects</a><a href="#process">Process</a></span><a class="btn" href="#contact">Get a quote</a></div></nav>
+
+<header class="band"><img src="img/bedroom.webp" alt="" fetchpriority="high"><div class="in">
+ <span class="tag">Custom furniture and interiors · Handewadi, Pune</span>
+ <h1>Furniture made for your home, not off the shelf</h1>
+ <p>MAHI WOOD FURNITURE makes custom furniture, modular kitchens, wardrobes and TV units in Handewadi.</p>
+ <div class="row"><a class="btn" id="wa0" href="#contact">WhatsApp for a free consultation</a><a class="btn o" href="#work">See projects</a></div>
+ <div class="facts" id="facts"></div>
+</div></header>
+
+<section class="band intro"><div class="in">
+ <img src="img/shelf-unit.webp" alt="" loading="lazy">
+ <div><h2>Built to fit your home</h2><p>Every piece is sized to your room and finished the way you choose, so it fits perfectly and lasts for years.</p><a class="btn" href="#contact">Talk to us</a></div>
+</div></section>
+
+<section class="band" id="services"><div class="in">
+ <h2>What we do</h2>
+ <p>One team for design, materials, carpentry and site work, so you get one point of contact and one timeline.</p>
+ <div class="svc" id="svc"></div>
+</div></section>
+
+<section class="band work" id="work"><div class="in">
+ <h2>Spaces we love to create</h2>
+ <p>A look at the style and finish we bring to every project in Pune.</p>
+ <div class="gal" id="gal"></div>
+ <p class="small">Demo photos for preview. Your own project photos go here.</p>
+</div></section>
+
+<section class="band" id="process"><div class="in">
+ <h2>How we work</h2>
+ <div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band cta" id="contact"><div class="in">
+ <div><h2>Let's design your space</h2><p>Share your floor plan or site details and the rooms you want done. We'll come back with ideas and an estimate.</p>
+ <div class="row"><a class="btn" id="wa" href="#">WhatsApp us</a><a class="btn o" id="call" href="#">Call now</a></div></div>
+ <dl><dt>Phone</dt><dd>+91 80578 42080</dd><dt>Studio</dt><dd>Sr. No. 94, Handewadi Rd, near Pinacho Restaurant, Pune 412308</dd><dt>Google Maps</dt><dd><a href="https://www.google.com/maps/search/MAHI+WOOD+FURNITURE+Handewadi+Pune">Get directions</a></dd><dt>Working hours</dt><dd>Mon to Sat, 10 AM to 7 PM</dd></dl>
+</div></section>
+
+<footer>© MAHI WOOD FURNITURE, Pune · Demo website prepared by Yash Bagal, eMatrix Solutions (7385482367)</footer>
+
+<script>
+{
+const C={"facts": [["Handewadi", "Pune"], ["Made to measure", "fitted at home"], ["Free", "site visit and quote"]], "services": [["Modular kitchens", "Kitchens planned around how you cook.", "kitchen-marble"], ["Wardrobes", "Sliding and hinged wardrobes, made to measure.", "wardrobe"], ["TV units and storage", "Wall units and shelves.", "shelf-unit"], ["Beds and sofas", "Custom beds, sofas and seating.", "bedroom"]], "gallery": [["Bedroom", "bedroom"], ["Kitchen", "kitchen-pendant"], ["Living room", "living"], ["Kitchen", "kitchen-marble"], ["Wardrobe", "wardrobe"], ["Storage", "shelf-unit"]], "phone": "+91 80578 42080", "wa": "918057842080"};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('facts').innerHTML=C.facts.map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('');
+document.getElementById('svc').innerHTML=C.services.map(s=>`<article><img src="img/${esc(s[2])}.webp" alt="${esc(s[0])}" loading="lazy"><div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div></article>`).join('');
+document.getElementById('gal').innerHTML=C.gallery.map(g=>`<figure><img src="img/${esc(g[1])}.webp" alt="${esc(g[0])}" loading="lazy"><figcaption>${esc(g[0])}</figcaption></figure>`).join('');
+const steps=[["Consult","We visit your site, measure up and understand your needs and budget."],["Design","Layouts, 3D views and a clear quote with every material listed."],["Build","Our own team executes, with regular photo updates."],["Handover","Final clean-up, walkthrough and support after you move in."]];
+document.getElementById('steps').innerHTML=steps.map((s,i)=>`<div><b>${i+1}</b><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+if(C.wa){const w='https://wa.me/'+C.wa+'?text='+encodeURIComponent('Hi, I saw your website and would like to discuss an interior project.');document.getElementById('wa').href=w;document.getElementById('wa0').href=w}else{document.getElementById('wa').remove();document.getElementById('wa0').textContent='Book a free consultation'}
+document.getElementById('call').href='tel:'+C.phone.replace(/\s/g,'');
+}
+</script>
+</body>
+</html>
